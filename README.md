@@ -17,7 +17,7 @@
 
 ## 💰 Funding
 
-- **Young Scientists Fund (C)** — National Natural Science Foundation of China (NSFC) · 国家自然科学基金委员会
+- **Young Scientists Fund (国自然青年C类)** — National Natural Science Foundation of China (NSFC) · 国家自然科学基金委员会
 - **General Program (面上项目)** — China Postdoctoral Science Foundation (CPSF) · 中国博士后科学基金
 
 ## 📚 Selected Publications (First / Co-first Author)
